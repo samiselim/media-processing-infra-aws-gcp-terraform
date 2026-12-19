@@ -103,10 +103,10 @@ resource "google_cloud_run_service" "media_worker" {
   name     = "media-worker"
   location = var.region
 
-   template {
+  template {
     spec {
       containers {
-        image = "python:3.9-slim"
+        image   = "python:3.9-slim"
         command = ["python3", "-m", "http.server", "8080"]
         ports {
           container_port = 8080
@@ -131,10 +131,10 @@ resource "google_cloud_run_service" "transcription_worker" {
   name     = "transcription-worker"
   location = var.region
 
-    template {
+  template {
     spec {
       containers {
-        image = "python:3.9-slim"
+        image   = "python:3.9-slim"
         command = ["python3", "-m", "http.server", "8080"]
         ports {
           container_port = 8080
@@ -161,7 +161,7 @@ resource "google_cloud_run_service" "ai_worker" {
   template {
     spec {
       containers {
-        image = "python:3.9-slim"
+        image   = "python:3.9-slim"
         command = ["python3", "-m", "http.server", "8080"]
         ports {
           container_port = 8080
@@ -190,7 +190,7 @@ resource "google_cloud_run_service" "image_worker" {
   template {
     spec {
       containers {
-        image = "python:3.9-slim"
+        image   = "python:3.9-slim"
         command = ["python3", "-m", "http.server", "8080"]
         ports {
           container_port = 8080
@@ -215,10 +215,10 @@ resource "google_cloud_run_service" "trim_worker" {
   name     = "trim-worker"
   location = var.region
 
-   template {
+  template {
     spec {
       containers {
-        image = "python:3.9-slim"
+        image   = "python:3.9-slim"
         command = ["python3", "-m", "http.server", "8080"]
         ports {
           container_port = 8080

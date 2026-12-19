@@ -21,7 +21,7 @@ resource "google_compute_backend_service" "frontend_backend" {
     group = google_compute_region_network_endpoint_group.frontend_neg.id
   }
 
-#   health_checks = [google_compute_health_check.default.self_link]
+  #   health_checks = [google_compute_health_check.default.self_link]
 }
 
 

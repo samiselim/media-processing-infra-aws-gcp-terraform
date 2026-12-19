@@ -179,8 +179,8 @@ resource "aws_ecs_service" "api" {
   task_definition = aws_ecs_task_definition.api.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 }
@@ -193,8 +193,8 @@ resource "aws_ecs_service" "frontend" {
   task_definition = aws_ecs_task_definition.frontend.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 
@@ -213,8 +213,8 @@ resource "aws_ecs_service" "media_worker" {
   task_definition = aws_ecs_task_definition.media_worker.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 }
@@ -227,8 +227,8 @@ resource "aws_ecs_service" "transcription_worker" {
   task_definition = aws_ecs_task_definition.transcription_worker.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 }
@@ -241,8 +241,8 @@ resource "aws_ecs_service" "ai_worker" {
   task_definition = aws_ecs_task_definition.ai_worker.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 }
@@ -281,8 +281,8 @@ resource "aws_ecs_service" "image_worker" {
   task_definition = aws_ecs_task_definition.image_worker.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 }
@@ -322,8 +322,8 @@ resource "aws_ecs_service" "trim_worker" {
   task_definition = aws_ecs_task_definition.trim_worker.arn
 
   network_configuration {
-    subnets         = var.subnet_ids
-    security_groups = [var.security_group_id]
+    subnets          = var.subnet_ids
+    security_groups  = [var.security_group_id]
     assign_public_ip = true
   }
 }

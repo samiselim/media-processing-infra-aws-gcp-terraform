@@ -12,7 +12,7 @@ private_subnets    = ["10.0.1.0/24", "10.0.2.0/24"]
 
 # RDS Configuration
 db_username = "rds_username"
-db_password = "rdspassword123"
+db_password = "CHANGE_ME" # better: export TF_VAR_db_password instead of committing it
 
 # Security Groups
 rds_sg_name        = "rds-sg"

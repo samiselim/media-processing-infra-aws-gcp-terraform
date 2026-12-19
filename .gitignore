@@ -1,0 +1,7 @@
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+# GCP service-account keys
+gcp-key.json
+*-key.json
